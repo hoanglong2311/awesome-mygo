@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "tangbao",
+	"name": "糖包 (Tangbao)",
+	"author": "akiteet",
+	"kind": "native",
+	"platforms": [
+		"win"
+	],
+	"group": "agents",
+	"url": "https://github.com/akiteet/tangbao",
+	"repo": "akiteet/tangbao",
+	"summary": {
+		"en": "A local-first AI companion with multi-agent group chat and a workspace that runs coding CLIs.",
+		"zh-CN": "本地优先的 AI 伙伴，支持多包子群聊，代码工作区可调度编程 CLI 与终端。",
+		"zh-TW": "本地優先的 AI 夥伴，支援多包子群聊，程式碼工作區可調度編碼 CLI 與終端機。",
+		"ja": "ローカル優先の AI 相棒。複数キャラのグループチャットと、コーディング CLI を動かすワークスペース。",
+		"ko": "로컬 우선 AI 동반자. 여러 에이전트 그룹 채팅과 코딩 CLI·터미널용 작업 공간."
+	},
+	"description": {
+		"en": "A Windows app written in pure Go and drawn with MyGo's native UI, with no WebView. It keeps AI companions, each with its own persona and memory, lets several of them work together in group chats, and connects to OpenAI-compatible and Anthropic APIs or a Codex login. Its code workspace has a built-in terminal and runs coding CLIs such as Claude Code, Codex and Gemini CLI.",
+		"zh-CN": "用纯 Go 编写、由 MyGo 原生 UI 绘制的 Windows 应用，不使用 WebView。可创建拥有独立人设与记忆的 AI 伙伴（包子），让多个包子在群组中协作，并接入 OpenAI 兼容接口、Anthropic 接口或 Codex 账号登录。代码工作区内置终端，可调度 Claude Code、Codex、Gemini CLI 等编程 CLI。",
+		"zh-TW": "以純 Go 撰寫、由 MyGo 原生 UI 繪製的 Windows 應用程式，不使用 WebView。可建立擁有獨立人設與記憶的 AI 夥伴（包子），讓多個包子在群組中協作，並串接 OpenAI 相容介面、Anthropic 介面或 Codex 帳號登入。程式碼工作區內建終端機，可調度 Claude Code、Codex、Gemini CLI 等編碼 CLI。",
+		"ja": "純粋な Go で書かれ、MyGo のネイティブ UI で描かれた Windows アプリ。WebView は使いません。それぞれ独自の人格と記憶を持つ AI の相棒（包子）を作り、複数をグループチャットで協力させられます。OpenAI 互換 API、Anthropic API、Codex アカウントのログインに対応します。コードワークスペースにはターミナルが組み込まれ、Claude Code、Codex、Gemini CLI などのコーディング CLI を動かせます。",
+		"ko": "순수 Go로 작성하고 MyGo의 네이티브 UI로 그린 Windows 앱으로, WebView를 쓰지 않습니다. 각자 고유한 페르소나와 기억을 가진 AI 동반자(바오쯔)를 만들고 여러 명을 그룹 채팅에서 함께 일하게 할 수 있으며, OpenAI 호환 API, Anthropic API, Codex 계정 로그인을 지원합니다. 코드 작업 공간에는 터미널이 내장되어 Claude Code, Codex, Gemini CLI 같은 코딩 CLI를 실행합니다."
+	},
+	"icon": {
+		"file": "tangbao.webp"
+	},
+	"screenshot": "tangbao.webp",
+	"added": "2026-12-13T02:36:31Z"
+}
