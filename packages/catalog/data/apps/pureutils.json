@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "pureutils",
+	"name": "PureUtils",
+	"author": "WangsYi",
+	"kind": "native",
+	"platforms": [
+		"win"
+	],
+	"group": "system",
+	"url": "https://wangsyi.github.io/PureUtils/",
+	"repo": "WangsYi/PureUtils",
+	"summary": {
+		"en": "Windows utilities in one app: screenshots, recording, clipboard history, archives, file search.",
+		"zh-CN": "Windows 效率工具合集：截图、录屏、剪贴板历史、看图、视频、压缩包与全盘搜索。",
+		"zh-TW": "Windows 效率工具套件：截圖、錄影、剪貼簿紀錄、看圖、影片、壓縮檔與全碟搜尋。",
+		"ja": "Windows 向けツール集。スクリーンショット、録画、クリップボード履歴、アーカイブ、ファイル検索。",
+		"ko": "Windows 유틸리티 모음. 스크린샷, 녹화, 클립보드 기록, 압축 파일, 파일 검색."
+	},
+	"description": {
+		"en": "Windows 10 and 11 desktop tools in one executable, drawn with MyGo's native GPU UI with no WebView, JavaScript or cgo. Its eight plugins cover screenshots with annotation and pinning, screen recording, searchable clipboard history, an image viewer for 40+ formats, a libmpv video player, archives, hardware monitoring and NTFS file search, and the installer lets you pick which ones to install.",
+		"zh-CN": "Windows 10/11 桌面效率套件，由 MyGo 原生 GPU UI 绘制，只有一个可执行文件，不用 WebView、JavaScript 和 cgo。八个插件涵盖截图标注与贴图、录屏、可搜索的剪贴板历史、支持 40 多种格式的看图、基于 libmpv 的视频播放、压缩包管理、硬件监控和 NTFS 全盘搜索，安装时可按需勾选组件。",
+		"zh-TW": "Windows 10/11 桌面效率套件，由 MyGo 原生 GPU UI 繪製，只有一個執行檔，不用 WebView、JavaScript 和 cgo。八個外掛涵蓋截圖標註與釘選、螢幕錄影、可搜尋的剪貼簿紀錄、支援 40 多種格式的看圖、以 libmpv 為基礎的影片播放、壓縮檔管理、硬體監控和 NTFS 全碟搜尋，安裝時可依需要勾選元件。",
+		"ja": "Windows 10・11 向けのデスクトップツールを一つの実行ファイルにまとめた、MyGo のネイティブ GPU UI で描かれるアプリ。WebView も JavaScript も cgo も使いません。8 つのプラグインで、注釈と貼り付けができるスクリーンショット、画面録画、検索できるクリップボード履歴、40 以上の形式に対応する画像ビューアー、libmpv による動画再生、圧縮ファイルの管理、ハードウェアモニター、NTFS のファイル検索をまかない、インストール時に必要なものだけを選べます。",
+		"ko": "Windows 10·11용 데스크톱 도구를 실행 파일 하나에 담고 MyGo의 네이티브 GPU UI로 그린 앱으로, WebView도 JavaScript도 cgo도 쓰지 않습니다. 여덟 개의 플러그인이 주석과 고정이 되는 스크린샷, 화면 녹화, 검색 가능한 클립보드 기록, 40가지 이상 형식을 여는 이미지 뷰어, libmpv 기반 동영상 재생, 압축 파일 관리, 하드웨어 모니터링, NTFS 파일 검색을 맡으며, 설치할 때 필요한 것만 고를 수 있습니다."
+	},
+	"icon": {
+		"file": "pureutils.webp"
+	},
+	"screenshot": "pureutils.webp",
+	"added": "2026-12-13T02:36:31Z"
+}
