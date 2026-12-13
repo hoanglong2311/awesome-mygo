@@ -1,0 +1,37 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "cody-desktop",
+	"name": "Cody Desktop",
+	"author": "SASUKE40",
+	"kind": "web",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "agents",
+	"url": "https://github.com/SASUKE40/cody",
+	"repo": "SASUKE40/cody",
+	"summary": {
+		"en": "Desktop app for Cody, a coding agent whose one tool runs Python to edit files and run commands.",
+		"zh-CN": "Cody 编程智能体的桌面版：模型只靠一个运行 Python 的工具改文件、跑命令。",
+		"zh-TW": "Cody 程式開發代理的桌面版：模型只靠一個執行 Python 的工具改檔案、跑指令。",
+		"ja": "コーディングエージェント Cody のデスクトップ版。Python を動かすツール一つで作業する。",
+		"ko": "코딩 에이전트 Cody의 데스크톱 앱. Python 도구 하나로 파일을 고치고 명령을 실행합니다."
+	},
+	"description": {
+		"en": "The desktop app of Cody, a coding agent whose model gets one tool: it writes Python, and Cody runs it to read and change files and run commands. It works with a provider key, a local model or a ChatGPT, Claude, Gemini or GitHub Copilot plan, and can ask before each Python call. The desktop app is built with MyGo and a web frontend; the terminal chat and one-shot runs come from Cody's CLI.",
+		"zh-CN": "Cody 编程智能体的桌面应用。Cody 只给模型一个工具：模型写 Python，Cody 执行它来读写文件、运行命令。可以使用服务商密钥、本地模型，或 ChatGPT、Claude、Gemini、GitHub Copilot 订阅，并可在每次运行 Python 前征求确认。桌面应用由 MyGo 以 Web 前端构建，终端聊天和单次运行则由 Cody 命令行提供。",
+		"zh-TW": "Cody 程式開發代理的桌面版。Cody 只給模型一個工具：模型寫 Python，Cody 執行它來讀寫檔案、執行指令。可使用服務商金鑰、本機模型，或 ChatGPT、Claude、Gemini、GitHub Copilot 方案，並可在每次執行 Python 前先徵求確認。桌面版由 MyGo 以 Web 前端建置，終端機聊天與單次執行則由 Cody 命令列提供。",
+		"ja": "コーディングエージェント Cody のデスクトップ版。モデルに渡すツールは一つだけで、モデルが書いた Python を Cody が実行し、ファイルの読み書きやコマンド実行を行います。プロバイダーの API キー、ローカルモデル、ChatGPT・Claude・Gemini・GitHub Copilot のプランで使え、Python を実行するたびに確認を求めることもできます。デスクトップ版は MyGo と Web フロントエンドで作られ、ターミナルのチャットや単発実行は Cody の CLI が担います。",
+		"ko": "코딩 에이전트 Cody의 데스크톱 앱입니다. 모델에게 도구를 하나만 주며, 모델이 Python을 쓰면 Cody가 실행해 파일을 읽고 고치고 명령을 실행합니다. 공급자 API 키, 로컬 모델, ChatGPT·Claude·Gemini·GitHub Copilot 플랜으로 쓸 수 있고, Python을 실행할 때마다 확인을 받도록 할 수 있습니다. 데스크톱 앱은 MyGo와 웹 프런트엔드로 만들었고, 터미널 채팅과 단발 실행은 Cody CLI가 맡습니다."
+	},
+	"icon": {
+		"file": "cody-desktop.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "cody-desktop.webp",
+	"added": "2026-12-13T02:36:31Z"
+}
