@@ -1,0 +1,36 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "dsh-mygo-sakikotgw",
+	"name": "DSH-MyGo",
+	"author": "sakikoTGW",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"mac"
+	],
+	"group": "agents",
+	"url": "https://github.com/sakikoTGW/DSH-MyGo.Ver",
+	"repo": "sakikoTGW/DSH-MyGo.Ver",
+	"summary": {
+		"en": "A native Windows client for DeepSeek Harness, with subagents, a terminal and scheduled tasks.",
+		"zh-CN": "DeepSeek Harness 原生 Windows 桌面端：子智能体、终端、定时任务",
+		"zh-TW": "DeepSeek Harness 原生 Windows 桌面端：子代理、終端機、排程任務",
+		"ja": "DeepSeek Harness のネイティブ Windows 版。サブエージェントや定期タスクも扱える",
+		"ko": "DeepSeek Harness용 네이티브 Windows 클라이언트. 서브에이전트와 예약 작업까지"
+	},
+	"description": {
+		"en": "A Windows desktop client for DeepSeek Harness, drawn with MyGo's native UI with no Chromium or WebView, that bundles Node and the DSH runtime in its installer. Messages expand into a timeline of tool calls and token use, tasks split across parallel subagents, and scheduled tasks keep running from the tray, beside a built-in terminal and workspace files.",
+		"zh-CN": "DeepSeek Harness 的 Windows 桌面端，由 MyGo 原生 UI 绘制，没有 Chromium 和 WebView，安装包自带 Node 与 DSH 运行时。消息可展开成工具调用与 token 用量的时间线，任务可拆给子智能体并行执行，定时任务关掉窗口后仍在托盘里运行，终端和工作区文件也在同一个窗口里。",
+		"zh-TW": "DeepSeek Harness 的 Windows 桌面端，由 MyGo 原生 UI 繪製，沒有 Chromium 和 WebView，安裝檔內建 Node 與 DSH 執行環境。訊息可展開成工具呼叫與 token 用量的時間軸，任務可拆給子代理平行執行，排程任務在關閉視窗後仍於系統匣中執行，終端機與工作區檔案也在同一個視窗裡。",
+		"ja": "MyGo のネイティブ UI で描かれた DeepSeek Harness の Windows 用デスクトップクライアント。Chromium も WebView も使わず、インストーラーに Node と DSH ランタイムを同梱しています。メッセージはツール呼び出しやトークン使用量のタイムラインに展開でき、タスクはサブエージェントに分けて並行実行し、定期タスクはウィンドウを閉じてもトレイから動き続けます。ターミナルとワークスペースのファイルも同じウィンドウにあります。",
+		"ko": "MyGo의 네이티브 UI로 그린 DeepSeek Harness용 Windows 데스크톱 클라이언트로, Chromium도 WebView도 쓰지 않고 설치 파일에 Node와 DSH 런타임을 함께 담았습니다. 메시지를 도구 호출과 토큰 사용량의 타임라인으로 펼쳐 볼 수 있고, 작업을 서브에이전트에 나눠 병렬로 실행하며, 예약 작업은 창을 닫아도 트레이에서 계속 돌아갑니다. 터미널과 작업 공간 파일도 같은 창에 있습니다."
+	},
+	"icon": {
+		"file": "dsh-mygo-sakikotgw.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "dsh-mygo-sakikotgw.webp",
+	"added": "2026-12-13T02:36:31Z"
+}
