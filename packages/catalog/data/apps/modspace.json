@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "modspace",
+	"name": "modspace",
+	"author": "tuananh",
+	"kind": "native",
+	"platforms": [
+		"linux"
+	],
+	"group": "system",
+	"url": "https://github.com/tuananh/modspace",
+	"repo": "tuananh/modspace",
+	"summary": {
+		"en": "Keyboard-first Linux launcher for apps, clipboard history, emoji, AI, weather and system actions.",
+		"zh-CN": "键盘优先的 Linux 启动器：应用、剪贴板历史、表情、AI 问答、天气与系统操作。",
+		"zh-TW": "鍵盤優先的 Linux 啟動器：應用程式、剪貼簿、表情符號、AI 問答、天氣與系統操作。",
+		"ja": "キーボード中心の Linux ランチャー。アプリ、クリップボード履歴、絵文字、AI、天気、システム操作。",
+		"ko": "키보드 중심의 Linux 런처. 앱, 클립보드 기록, 이모지, AI, 날씨, 시스템 동작을 한곳에서."
+	},
+	"description": {
+		"en": "A launcher palette for Linux opened with Super+Space, drawn with MyGo's native UI rather than a web view; it needs GTK 4.14 or newer. One ranked list mixes apps, system commands and saved AI prompts. It also keeps a local clipboard history, picks emoji, answers questions through any OpenAI-compatible endpoint, shows Open-Meteo weather, and can lock, suspend or shut down the machine.",
+		"zh-CN": "按 Super+Space 呼出的 Linux 启动面板，由 MyGo 原生 UI 绘制，不用 Web 视图，需要 GTK 4.14 或更新版本。应用、系统命令和保存好的 AI 提示词排在同一个列表里。它还在本地保存剪贴板历史，可以挑选表情，通过任意兼容 OpenAI 的接口回答问题，显示 Open-Meteo 天气，并能锁屏、睡眠或关机。",
+		"zh-TW": "按 Super+Space 叫出的 Linux 啟動面板，由 MyGo 原生 UI 繪製，不用 Web 視圖，需要 GTK 4.14 或更新版本。應用程式、系統指令和儲存好的 AI 提示詞排在同一個清單裡。它還在本機保存剪貼簿歷史，可以挑選表情符號，透過任何相容 OpenAI 的端點回答問題，顯示 Open-Meteo 天氣，並能鎖定、睡眠或關機。",
+		"ja": "Super+Space で呼び出す Linux 用のランチャーパレット。Web ビューではなく MyGo のネイティブ UI で描かれ、GTK 4.14 以降が必要です。アプリ、システムコマンド、保存した AI プロンプトをひとつのランキングで並べます。クリップボード履歴をローカルに残し、絵文字を選び、OpenAI 互換のエンドポイントで質問に答え、Open-Meteo の天気を表示し、ロック・スリープ・シャットダウンもできます。",
+		"ko": "Super+Space로 불러내는 Linux용 런처 팔레트로, 웹 뷰가 아닌 MyGo의 네이티브 UI로 그렸으며 GTK 4.14 이상이 필요합니다. 앱, 시스템 명령, 저장해 둔 AI 프롬프트를 하나의 순위 목록에 함께 보여 줍니다. 클립보드 기록을 로컬에 남기고, 이모지를 고르고, OpenAI 호환 엔드포인트로 질문에 답하고, Open-Meteo 날씨를 보여 주며, 잠금·절전·시스템 종료도 할 수 있습니다."
+	},
+	"icon": {
+		"file": "modspace.webp"
+	},
+	"screenshot": "modspace.webp",
+	"added": "2026-12-13T02:36:31Z"
+}
