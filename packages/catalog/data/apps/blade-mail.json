@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "blade-mail",
+	"name": "Blade Mail",
+	"author": "bangnokia",
+	"kind": "web",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "dev",
+	"url": "https://blademail.app",
+	"repo": "bangnokia/blademail",
+	"summary": {
+		"en": "A local SMTP inbox that catches the email your app sends during development.",
+		"zh-CN": "本地 SMTP 收件箱，截获开发时应用发出的邮件，方便预览与调试。",
+		"zh-TW": "本機 SMTP 收件匣，攔截開發時應用程式寄出的郵件，方便預覽與除錯。",
+		"ja": "開発中のアプリが送るメールを受け止める、ローカルの SMTP 受信箱。",
+		"ko": "개발 중인 앱이 보내는 메일을 받아 두는 로컬 SMTP 받은편지함."
+	},
+	"description": {
+		"en": "Blade Mail runs a local SMTP server on 127.0.0.1:1025 and keeps the mail your app sends during development, with its attachments, in a local SQLite file until you delete it. The preview blocks remote images by default, and an X-Blade-Project header groups mail by project. It pairs a Go SMTP backend with a Vue 3 web frontend that MyGo shows in the system WebView.",
+		"zh-CN": "Blade Mail 在 127.0.0.1:1025 上运行本地 SMTP 服务器，收下开发时应用发出的邮件，连同附件保存在本地 SQLite 文件中，直到你手动删除。预览默认屏蔽远程图片，在邮件中加上 X-Blade-Project 头即可按项目分组。后端用 Go 实现 SMTP 服务，界面是 Vue 3 网页前端，由 MyGo 在系统 WebView 中显示。",
+		"zh-TW": "Blade Mail 在 127.0.0.1:1025 上執行本機 SMTP 伺服器，收下開發時應用程式寄出的郵件，連同附件存在本機 SQLite 檔案中，直到你手動刪除。預覽預設封鎖遠端圖片，在郵件中加上 X-Blade-Project 標頭即可依專案分組。後端以 Go 實作 SMTP 服務，介面是 Vue 3 網頁前端，由 MyGo 在系統 WebView 中顯示。",
+		"ja": "Blade Mail は 127.0.0.1:1025 でローカルの SMTP サーバーを動かし、開発中のアプリが送ったメールを添付ファイルごとローカルの SQLite ファイルに保存します。保存したメールは削除するまで残ります。プレビューは既定でリモート画像をブロックし、X-Blade-Project ヘッダーでメールをプロジェクトごとにまとめられます。Go の SMTP バックエンドと Vue 3 の Web フロントエンドからなり、MyGo がシステムの WebView で表示します。",
+		"ko": "Blade Mail은 127.0.0.1:1025에서 로컬 SMTP 서버를 실행해, 개발 중인 앱이 보낸 메일을 첨부 파일과 함께 로컬 SQLite 파일에 보관하며, 삭제하기 전까지 남겨 둡니다. 미리보기는 기본으로 원격 이미지를 차단하고, X-Blade-Project 헤더로 메일을 프로젝트별로 묶을 수 있습니다. Go로 만든 SMTP 백엔드와 Vue 3 웹 프런트엔드로 이루어져 있으며, MyGo가 시스템 WebView로 화면을 띄웁니다."
+	},
+	"icon": {
+		"file": "blade-mail.webp"
+	},
+	"screenshot": "blade-mail.webp",
+	"added": "2026-12-13T02:36:31Z"
+}
