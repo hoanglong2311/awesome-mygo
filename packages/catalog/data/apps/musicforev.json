@@ -1,0 +1,22 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "musicforev",
+	"name": "MusicForEV",
+	"author": "QWQ123321123",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "media",
+	"url": "https://github.com/QWQ123321123/MusicForEV",
+	"repo": "QWQ123321123/MusicForEV",
+	"summary": {
+		"en": "MusicForEV 是一款基于 MyGo 框架、使用纯 Go 开发的开源桌面音乐播放器，无需 WebView 或 Electron。支持本地曲库管理、插件化在线音源、多种沉浸式播放界面、逐字歌词、桌面悬浮歌词、自定义动态壁纸、智能歌单、均衡器及交叉淡化等功能。注重原生性能、视觉美感与个性化体验，为喜欢收藏音乐、追求纯粹听歌体验的用户打造。"
+	},
+	"description": {
+		"en": "MusicForEV 是一款基于 MyGo 框架、使用纯 Go 开发的开源桌面音乐播放器，无需 WebView 或 Electron。支持本地曲库管理、插件化在线音源、多种沉浸式播放界面、逐字歌词、桌面悬浮歌词、自定义动态壁纸、智能歌单、均衡器及交叉淡化等功能。注重原生性能、视觉美感与个性化体验，为喜欢收藏音乐、追求纯粹听歌体验的用户打造。"
+	},
+	"added": "2026-12-14T03:27:51Z"
+}
