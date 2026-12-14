@@ -2,13 +2,15 @@
 	"$schema": "../schema/app.schema.json",
 	"slug": "onegit",
 	"name": "Onegit",
-	"author": "oneo-me",
+	"author": "nsgo-dev",
 	"kind": "native",
-	"platforms": ["mac"],
+	"platforms": [
+		"mac"
+	],
 	"category": "DeveloperApplication",
 	"group": "dev",
-	"url": "https://github.com/oneo-me/onegit",
-	"repo": "oneo-me/onegit",
+	"url": "https://github.com/nsgo-dev/nsgo-onegit",
+	"repo": "nsgo-dev/nsgo-onegit",
 	"summary": {
 		"en": "A worktree-centered macOS Git client that gathers many repositories in one window.",
 		"zh-CN": "以工作树为中心的 macOS Git 客户端，在一个窗口里浏览多个仓库。",
