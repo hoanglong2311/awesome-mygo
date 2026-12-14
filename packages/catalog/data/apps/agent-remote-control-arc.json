@@ -2,15 +2,15 @@
 	"$schema": "../schema/app.schema.json",
 	"slug": "agent-remote-control-arc",
 	"name": "Agent Remote Control (ARC)",
-	"author": "whzxc",
+	"author": "w2hq",
 	"kind": "web",
 	"platforms": [
 		"win",
 		"mac"
 	],
 	"group": "agents",
-	"url": "https://github.com/whzxc/agent-remote-control",
-	"repo": "whzxc/agent-remote-control",
+	"url": "https://github.com/w2hq/agent-remote-control",
+	"repo": "w2hq/agent-remote-control",
 	"summary": {
 		"en": "Connects Claude, ChatGPT and other MCP clients to Codex and other coding agents on your computer.",
 		"zh-CN": "让 Claude、ChatGPT 等 MCP 客户端调用本机 Codex 等编程智能体。",
