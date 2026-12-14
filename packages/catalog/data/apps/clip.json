@@ -1,0 +1,21 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "clip",
+	"name": "clip",
+	"author": "clip-rss",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "notes",
+	"url": "https://github.com/clip-rss/clip",
+	"summary": {
+		"en": "简单好用的跨平台 RSS 阅读器 —— 支持 macOS / Windows，专注于快速浏览与阅读。"
+	},
+	"description": {
+		"en": "简单好用的跨平台 RSS 阅读器 —— 支持 macOS / Windows，专注于快速浏览与阅读。"
+	},
+	"added": "2026-12-14T03:21:32Z"
+}
