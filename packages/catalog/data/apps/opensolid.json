@@ -1,0 +1,22 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "opensolid",
+	"name": "openSolid",
+	"author": "winterlzd",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "dev",
+	"url": "https://github.com/winterlzd/openSolid",
+	"repo": "winterlzd/openSolid",
+	"summary": {
+		"en": "openSolid is an open source SolidWorks, made by MyGo, with native UI and built-in MCP, supporting different systems."
+	},
+	"description": {
+		"en": "openSolid is an open source SolidWorks, made by MyGo, with native UI and built-in MCP, supporting different systems."
+	},
+	"added": "2026-12-15T12:22:48Z"
+}
