@@ -6,9 +6,15 @@
 	"tag": "theme",
 	"surface": "native",
 	"summary": {
-		"en": "shadcn/ui, ported to Go for MyGo's native UI."
+		"en": "shadcn/ui ported to Go for MyGo's native UI: 65 components in the new-york-v4 design with an immediate-mode API, and light and dark theme tokens that follow the system appearance.",
+		"zh-CN": "把 shadcn/ui 移植到 Go 的 MyGo 原生 UI 组件库，含 65 个 new-york-v4 风格组件、即时模式 API，以及随系统外观切换的浅色和深色主题。",
+		"zh-TW": "把 shadcn/ui 移植到 Go 的 MyGo 原生 UI 元件庫，含 65 個 new-york-v4 風格元件、即時模式 API，以及隨系統外觀切換的淺色和深色主題。",
+		"ja": "shadcn/ui を Go に移植した、MyGo のネイティブ UI 向けコンポーネントライブラリ。new-york-v4 デザインの 65 コンポーネントと即時モードの API、システムの外観に合わせて切り替わるライト・ダークのテーマを備えます。",
+		"ko": "shadcn/ui를 Go로 옮긴 MyGo 네이티브 UI용 컴포넌트 라이브러리로, new-york-v4 디자인의 컴포넌트 65개와 즉시 모드 API, 시스템 외관을 따르는 라이트·다크 테마를 제공합니다."
 	},
 	"repo": "mingslife/shadcn-mygo",
 	"url": "https://github.com/mingslife/shadcn-mygo",
+	"homepage": "https://shadcn-mygo.com/",
+	"screenshot": "shadcn-mygo.webp",
 	"added": "2026-12-15T09:40:51Z"
 }
