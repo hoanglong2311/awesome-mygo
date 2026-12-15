@@ -1,0 +1,14 @@
+{
+	"$schema": "../schema/ui.schema.json",
+	"slug": "shadcn-mygo",
+	"name": "shadcn-mygo",
+	"author": "Ming",
+	"tag": "theme",
+	"surface": "native",
+	"summary": {
+		"en": "shadcn/ui, ported to Go for MyGo's native UI."
+	},
+	"repo": "mingslife/shadcn-mygo",
+	"url": "https://github.com/mingslife/shadcn-mygo",
+	"added": "2026-12-15T09:40:51Z"
+}
