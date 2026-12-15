@@ -4,14 +4,21 @@
 	"name": "openSolid",
 	"author": "winterlzd",
 	"summary": {
-		"en": "openSolid is an open source SolidWorks, made by MyGo, with native UI and built-in MCP, supporting different systems."
+		"en": "A parametric CAD desktop app in the style of SolidWorks, with a built-in MCP server that lets an AI assistant build and edit parts in the same document.",
+		"zh-CN": "沿用 SolidWorks 操作习惯的参数化 CAD 桌面应用，内置 MCP 服务，AI 助手可在同一份文档中建模和修改零件。",
+		"zh-TW": "沿用 SolidWorks 操作習慣的參數化 CAD 桌面應用程式，內建 MCP 服務，AI 助理可在同一份文件中建模並修改零件。",
+		"ja": "SolidWorks の操作感を踏襲したパラメトリック CAD のデスクトップアプリ。MCP サーバーを内蔵し、AI アシスタントが同じドキュメント上で部品を作成、編集できる。",
+		"ko": "SolidWorks 사용 방식을 따르는 파라메트릭 CAD 데스크톱 앱입니다. MCP 서버가 내장되어 AI 어시스턴트가 같은 문서에서 부품을 만들고 수정할 수 있습니다."
 	},
 	"repo": "winterlzd/openSolid",
 	"url": "https://github.com/winterlzd/openSolid",
-	"type": "skill",
+	"type": "mcp",
 	"install": "npx skills add winterlzd/openSolid",
 	"tags": [
-		"ai"
+		"mcp",
+		"cad",
+		"modeling"
 	],
+	"screenshot": "opensolid.webp",
 	"added": "2026-12-15T12:16:36Z"
 }
