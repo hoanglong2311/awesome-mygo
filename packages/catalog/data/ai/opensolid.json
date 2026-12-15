@@ -1,0 +1,17 @@
+{
+	"$schema": "../schema/ai.schema.json",
+	"slug": "opensolid",
+	"name": "openSolid",
+	"author": "winterlzd",
+	"summary": {
+		"en": "openSolid is an open source SolidWorks, made by MyGo, with native UI and built-in MCP, supporting different systems."
+	},
+	"repo": "winterlzd/openSolid",
+	"url": "https://github.com/winterlzd/openSolid",
+	"type": "skill",
+	"install": "npx skills add winterlzd/openSolid",
+	"tags": [
+		"ai"
+	],
+	"added": "2026-12-15T12:16:36Z"
+}
