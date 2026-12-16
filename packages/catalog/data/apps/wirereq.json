@@ -13,10 +13,22 @@
 	"url": "https://github.com/liwook/WireReq",
 	"repo": "liwook/WireReq",
 	"summary": {
-		"en": "纯 Go + MyGo 原生 UI 的桌面 API 客户端，支持 HTTP/WebSocket、OpenAPI 与 Postman 集合导入、环境变量和本地存储；无 WebView、单进程，因此冷启动快、空闲内存占用低，适合用完就关、不想让工具常驻后台的开发者。"
+		"en": "A native desktop API client for HTTP and WebSocket that keeps request data on your machine.",
+		"zh-CN": "原生桌面 API 客户端，支持 HTTP 与 WebSocket，请求数据只存本机。",
+		"zh-TW": "原生桌面 API 用戶端，支援 HTTP 與 WebSocket，請求資料只存本機。",
+		"ja": "HTTP と WebSocket に対応したネイティブなデスクトップ API クライアント。",
+		"ko": "HTTP와 WebSocket을 지원하는 네이티브 데스크톱 API 클라이언트."
 	},
 	"description": {
-		"en": "纯 Go + MyGo 原生 UI 的桌面 API 客户端，支持 HTTP/WebSocket、OpenAPI 与 Postman 集合导入、环境变量和本地存储；无 WebView、单进程，因此冷启动快、空闲内存占用低，适合用完就关、不想让工具常驻后台的开发者。"
+		"en": "A desktop API client for HTTP and WebSocket, written in Go and drawn with MyGo's native UI. It sends requests with Bearer, Basic or API-key auth, streams chunked and SSE responses, keeps environment variables with secrets in the system credential store, and imports OpenAPI 3.0/3.1 and Postman v2.1 collections. Request data stays on your machine, and the first UI language is Chinese.",
+		"zh-CN": "用 Go 编写、由 MyGo 原生 UI 绘制的 HTTP 与 WebSocket 桌面 API 客户端。支持 Bearer、Basic 与 API Key 认证，可流式显示分块和 SSE 响应，环境变量中的密钥存入系统凭据库，并能导入 OpenAPI 3.0/3.1 与 Postman v2.1 集合。请求数据只保存在本机，界面语言目前以中文为主。",
+		"zh-TW": "用 Go 撰寫、由 MyGo 原生 UI 繪製的 HTTP 與 WebSocket 桌面 API 用戶端。支援 Bearer、Basic 與 API Key 驗證，可串流顯示分塊和 SSE 回應，環境變數中的機密值存入系統憑證庫，並能匯入 OpenAPI 3.0/3.1 與 Postman v2.1 集合。請求資料只保存在本機，介面語言目前以中文為主。",
+		"ja": "Go で書かれ、MyGo のネイティブ UI で描かれた HTTP・WebSocket 用のデスクトップ API クライアント。Bearer・Basic・API キー認証でリクエストを送り、チャンクや SSE のレスポンスをそのまま流して表示します。環境変数のシークレットは OS の資格情報ストアに保存し、OpenAPI 3.0/3.1 と Postman v2.1 のコレクションを読み込めます。データは手元に置かれ、UI の最初の言語は中国語です。",
+		"ko": "Go로 작성하고 MyGo의 네이티브 UI로 그린 HTTP·WebSocket용 데스크톱 API 클라이언트입니다. Bearer, Basic, API 키 인증으로 요청을 보내고 청크와 SSE 응답을 스트리밍으로 보여 주며, 환경 변수의 비밀 값은 운영체제 자격 증명 저장소에 보관하고 OpenAPI 3.0/3.1과 Postman v2.1 컬렉션을 가져올 수 있습니다. 요청 데이터는 로컬에 남고, UI의 첫 언어는 중국어입니다."
 	},
+	"icon": {
+		"file": "wirereq.webp"
+	},
+	"screenshot": "wirereq.webp",
 	"added": "2026-12-16T02:48:08Z"
 }
