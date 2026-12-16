@@ -1,0 +1,22 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "wirereq",
+	"name": "WireReq",
+	"author": "liwook",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "dev",
+	"url": "https://github.com/liwook/WireReq",
+	"repo": "liwook/WireReq",
+	"summary": {
+		"en": "纯 Go + MyGo 原生 UI 的桌面 API 客户端，支持 HTTP/WebSocket、OpenAPI 与 Postman 集合导入、环境变量和本地存储；无 WebView、单进程，因此冷启动快、空闲内存占用低，适合用完就关、不想让工具常驻后台的开发者。"
+	},
+	"description": {
+		"en": "纯 Go + MyGo 原生 UI 的桌面 API 客户端，支持 HTTP/WebSocket、OpenAPI 与 Postman 集合导入、环境变量和本地存储；无 WebView、单进程，因此冷启动快、空闲内存占用低，适合用完就关、不想让工具常驻后台的开发者。"
+	},
+	"added": "2026-12-16T02:48:08Z"
+}
