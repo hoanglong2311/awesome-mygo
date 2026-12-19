@@ -29,9 +29,6 @@
 	"icon": {
 		"file": "mygo-jsonfmt.webp"
 	},
-	"provisional": [
-		"icon"
-	],
 	"screenshot": "mygo-jsonfmt.webp",
 	"added": "2026-12-08T02:31:54Z"
 }
