@@ -1,0 +1,35 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "clashmygo",
+	"name": "ClashMyGo",
+	"author": "zhhzhfya",
+	"kind": "native",
+	"platforms": [
+		"win"
+	],
+	"group": "network",
+	"url": "https://github.com/zhhzhfya/clash-mygo",
+	"repo": "zhhzhfya/clash-mygo",
+	"summary": {
+		"en": "A Windows proxy client for the meow-rs core, with subscriptions, nodes, rules and TUN mode.",
+		"zh-CN": "meow-rs 内核的 Windows 代理客户端：订阅、节点、规则与 TUN 模式。",
+		"zh-TW": "meow-rs 核心的 Windows 代理用戶端：訂閱、節點、規則與 TUN 模式。",
+		"ja": "meow-rs コアの Windows 用プロキシクライアント。購読、ノード、ルール、TUN を管理。",
+		"ko": "meow-rs 코어 기반 Windows 프록시 클라이언트. 구독, 노드, 규칙, TUN 관리."
+	},
+	"description": {
+		"en": "A Windows desktop client for the meow-rs proxy core, with a native GUI built in Go and MyGo. It starts the bundled meow.exe and manages it over its local HTTP API: switching remote subscriptions and local configs, testing nodes for latency and download speed, filtering connections and rules, and turning the system proxy or TUN mode on and off. TUN mode needs administrator rights and wintun.dll.",
+		"zh-CN": "基于 meow-rs 内核的 Windows 桌面代理客户端，用 Go 和 MyGo 原生 UI 构建。启动时会拉起内置的 meow.exe，并通过本地 HTTP API 进行管理：切换远程订阅与本地配置，测试节点延迟和下载速度，过滤连接与规则，开关系统代理或 TUN 模式。启用 TUN 需要管理员权限和 wintun.dll。",
+		"zh-TW": "以 meow-rs 核心為基礎的 Windows 桌面代理用戶端，用 Go 和 MyGo 原生 UI 打造。啟動時會帶起內建的 meow.exe，並透過本機 HTTP API 管理：切換遠端訂閱與本機設定，測試節點延遲和下載速度，篩選連線與規則，開關系統代理或 TUN 模式。啟用 TUN 需要系統管理員權限和 wintun.dll。",
+		"ja": "meow-rs コアを使う Windows 向けのデスクトップ用プロキシクライアントで、Go と MyGo のネイティブ UI で作られています。起動時に同梱の meow.exe を立ち上げ、ローカルの HTTP API 経由で操作します。リモートの購読とローカル設定の切り替え、ノードの遅延とダウンロード速度の測定、接続とルールの絞り込み、システムプロキシや TUN モードのオン・オフができます。TUN モードには管理者権限と wintun.dll が必要です。",
+		"ko": "meow-rs 코어를 쓰는 Windows 데스크톱 프록시 클라이언트로, Go와 MyGo의 네이티브 UI로 만들었습니다. 실행하면 내장된 meow.exe를 띄우고 로컬 HTTP API로 관리합니다. 원격 구독과 로컬 설정을 전환하고, 노드의 지연 시간과 다운로드 속도를 측정하며, 연결과 규칙을 필터링하고, 시스템 프록시나 TUN 모드를 켜고 끌 수 있습니다. TUN 모드에는 관리자 권한과 wintun.dll이 필요합니다."
+	},
+	"icon": {
+		"file": "clashmygo.webp"
+	},
+	"provisional": [
+		"icon"
+	],
+	"screenshot": "clashmygo.webp",
+	"added": "2026-12-13T02:36:31Z"
+}
