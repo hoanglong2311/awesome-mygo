@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "musicforev",
+	"name": "MusicForEV",
+	"author": "QWQ123321123",
+	"kind": "native",
+	"platforms": [
+		"win"
+	],
+	"group": "media",
+	"url": "https://github.com/QWQ123321123/MusicForEV",
+	"repo": "QWQ123321123/MusicForEV",
+	"summary": {
+		"en": "A native music player for your local library, with plugins that add music sources and lyrics.",
+		"zh-CN": "原生桌面音乐播放器，管理本地曲库，也可通过插件接入音源和歌词。",
+		"zh-TW": "原生桌面音樂播放器，管理本機曲庫，也可透過外掛接入音源與歌詞。",
+		"ja": "ローカルの曲を管理するネイティブな音楽プレーヤー。プラグインで音源や歌詞も追加できる。",
+		"ko": "로컬 음악을 관리하는 네이티브 음악 플레이어. 플러그인으로 음원과 가사도 연결합니다."
+	},
+	"description": {
+		"en": "A Windows desktop music player drawn with MyGo's native UI, with no WebView, Node or CGO. It can play only your local folders or add music sources and lyrics through plugins, and keeps the library, playlists, ratings and listening history on your machine. A library tidy-up view finds untagged, incomplete or likely duplicate tracks, and the sound settings offer a five-band equalizer.",
+		"zh-CN": "用 MyGo 原生 UI 绘制的 Windows 桌面音乐播放器，不需要 WebView、Node 或 CGO。可以只播放本地文件夹，也能通过插件接入音源和歌词；曲库、歌单、评分与听歌记录都保存在本机。「曲库整理」能找出未打标、资料不全或疑似重复的曲目，音效设置里还有五段均衡器。",
+		"zh-TW": "以 MyGo 原生 UI 繪製的 Windows 桌面音樂播放器，不需要 WebView、Node 或 CGO。可以只播放本機資料夾，也能透過外掛接入音源與歌詞；曲庫、播放清單、評分與聆聽紀錄都存放在本機。「曲库整理」能找出未標記、資料不全或疑似重複的曲目，音效設定中還有五段等化器。",
+		"ja": "MyGo のネイティブ UI で描かれた Windows 向けデスクトップ音楽プレーヤー。WebView も Node も CGO も使いません。ローカルのフォルダーだけで使うことも、プラグインで音源や歌詞を追加することもでき、ライブラリ、プレイリスト、評価、再生履歴はすべて手元の PC に保存されます。「曲库整理」ではタグなしや情報不足、重複の疑いがある曲を見つけられ、音響設定には 5 バンドのイコライザーがあります。",
+		"ko": "MyGo의 네이티브 UI로 그린 Windows용 데스크톱 음악 플레이어로, WebView, Node, CGO가 필요 없습니다. 로컬 폴더만으로 쓸 수도 있고 플러그인으로 음원과 가사를 연결할 수도 있으며, 라이브러리, 재생목록, 평점, 감상 기록은 모두 내 컴퓨터에 저장됩니다. 라이브러리 정리 화면에서 태그가 없거나 정보가 부족하거나 중복으로 보이는 곡을 찾을 수 있고, 음향 설정에는 5밴드 이퀄라이저가 있습니다."
+	},
+	"icon": {
+		"file": "musicforev.webp"
+	},
+	"screenshot": "musicforev.webp",
+	"added": "2026-12-14T03:27:51Z"
+}
