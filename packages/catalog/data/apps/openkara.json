@@ -1,0 +1,34 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "openkara",
+	"name": "OpenKara",
+	"author": "thedavidweng",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"linux",
+		"mac"
+	],
+	"group": "media",
+	"url": "https://openkara.blahaj.uk/",
+	"repo": "thedavidweng/openkara",
+	"summary": {
+		"en": "Karaoke from your own music: splits vocals from accompaniment on-device and shows synced lyrics.",
+		"zh-CN": "把自己的音乐变成卡拉 OK：在本机分离人声与伴奏，显示同步歌词。",
+		"zh-TW": "把自己的音樂變成卡拉 OK：在本機分離人聲與伴奏，顯示同步歌詞。",
+		"ja": "手持ちの音楽をカラオケに。端末上でボーカルと伴奏を分け、同期歌詞を表示。",
+		"ko": "내 음악을 노래방으로. 기기에서 보컬과 반주를 분리하고 싱크 가사를 보여 줍니다."
+	},
+	"description": {
+		"en": "A karaoke app for macOS, Windows and Linux, drawn with MyGo's native UI. It takes music you already own, separates vocals from accompaniment on-device with Demucs models, or into four stems, and shows synced lyrics from LRCLIB, embedded tags or .lrc files. You can change key and tempo, and the library is a self-contained folder that moves to a NAS or USB drive.",
+		"zh-CN": "用 MyGo 原生 UI 绘制的卡拉 OK 应用，支持 macOS、Windows 与 Linux。它使用你已有的音乐，借助 Demucs 模型在本机把人声与伴奏分开，也可分成四轨，并从 LRCLIB、内嵌标签或 .lrc 文件载入同步歌词。可以升降调、调整速度，曲库是一个独立文件夹，可放到 NAS 或 U 盘上使用。",
+		"zh-TW": "用 MyGo 原生 UI 繪製的卡拉 OK 應用程式，支援 macOS、Windows 與 Linux。它使用你已有的音樂，藉助 Demucs 模型在本機將人聲與伴奏分開，也可分成四軌，並從 LRCLIB、內嵌標籤或 .lrc 檔載入同步歌詞。可以升降調、調整速度，曲庫是一個獨立資料夾，可放到 NAS 或隨身碟上使用。",
+		"ja": "MyGo のネイティブ UI で描かれた、macOS・Windows・Linux 向けのカラオケアプリ。手持ちの音楽を Demucs モデルで端末上でボーカルと伴奏に、または 4 つのステムに分け、LRCLIB、埋め込みタグ、.lrc ファイルから同期歌詞を読み込みます。キーとテンポを変えられ、ライブラリは NAS や USB ドライブにそのまま移せる自己完結したフォルダーです。",
+		"ko": "MyGo의 네이티브 UI로 그린 macOS·Windows·Linux용 노래방 앱입니다. 이미 가진 음악을 Demucs 모델로 기기에서 보컬과 반주로, 또는 네 개의 스템으로 분리하고, LRCLIB, 내장 태그, .lrc 파일에서 싱크 가사를 불러옵니다. 키와 템포를 바꿀 수 있고, 라이브러리는 NAS나 USB 드라이브로 그대로 옮길 수 있는 독립 폴더입니다."
+	},
+	"icon": {
+		"file": "openkara.webp"
+	},
+	"screenshot": "openkara.webp",
+	"added": "2026-12-13T02:36:31Z"
+}
