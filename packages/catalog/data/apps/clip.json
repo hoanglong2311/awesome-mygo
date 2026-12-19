@@ -1,0 +1,32 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "clip",
+	"name": "Clip",
+	"author": "clip-rss",
+	"kind": "native",
+	"platforms": [
+		"win",
+		"mac"
+	],
+	"group": "notes",
+	"url": "https://github.com/clip-rss/clip",
+	"summary": {
+		"en": "A native RSS reader for macOS and Windows, built for fast browsing and distraction-free reading.",
+		"zh-CN": "原生 macOS 与 Windows RSS 阅读器，专注快速浏览与无干扰阅读。",
+		"zh-TW": "原生 macOS 與 Windows RSS 閱讀器，專注快速瀏覽與無干擾閱讀。",
+		"ja": "macOS と Windows 向けのネイティブ RSS リーダー。すばやく目を通し、集中して読める。",
+		"ko": "macOS와 Windows용 네이티브 RSS 리더. 빠르게 훑어보고 방해 없이 읽습니다."
+	},
+	"description": {
+		"en": "An RSS and Atom reader for macOS and Windows, drawn with MyGo's native UI, with no webview and no Node toolchain. It shows sources, articles and the reading view in three columns, refreshes feeds in the background, imports and exports OPML, searches titles, summaries and notes in full text, and caches articles locally so they stay readable offline.",
+		"zh-CN": "用 MyGo 原生 UI 绘制的 macOS 与 Windows RSS/Atom 阅读器，不依赖 WebView，也不需要 Node 工具链。订阅源、文章列表与阅读视图分三栏排列；它在后台自动刷新订阅，支持 OPML 导入导出，可对标题、摘要和笔记进行全文搜索，并在本地缓存文章，离线也能阅读。",
+		"zh-TW": "用 MyGo 原生 UI 繪製的 macOS 與 Windows RSS/Atom 閱讀器，不依賴 WebView，也不需要 Node 工具鏈。訂閱來源、文章列表與閱讀視圖分三欄排列；它在背景自動更新訂閱，支援 OPML 匯入匯出，可對標題、摘要和筆記進行全文搜尋，並在本機快取文章，離線也能閱讀。",
+		"ja": "MyGo のネイティブ UI で描かれた macOS・Windows 向けの RSS/Atom リーダー。WebView も Node のツールチェーンも使いません。フィード、記事一覧、本文を 3 カラムで並べ、バックグラウンドで自動更新し、OPML の読み込みと書き出しに対応します。タイトル・要約・メモを全文検索でき、記事はローカルにキャッシュされるのでオフラインでも読めます。",
+		"ko": "MyGo의 네이티브 UI로 그린 macOS·Windows용 RSS/Atom 리더로, WebView도 Node 툴체인도 쓰지 않습니다. 구독 소스, 글 목록, 읽기 화면을 세 칸으로 나눠 보여 주고, 백그라운드에서 피드를 자동으로 새로 고치며 OPML 가져오기와 내보내기를 지원합니다. 제목, 요약, 메모를 전문 검색할 수 있고 글을 로컬에 캐시해 오프라인에서도 읽을 수 있습니다."
+	},
+	"icon": {
+		"file": "clip.webp"
+	},
+	"screenshot": "clip.webp",
+	"added": "2026-12-14T03:21:32Z"
+}
